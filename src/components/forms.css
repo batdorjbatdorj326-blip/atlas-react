@@ -1,0 +1,21 @@
+.page-narrow { max-width: 720px; margin: 0 auto; }
+.page-narrow h1 { margin: 0 0 18px; font-size: 24px; }
+.form-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+.form-card label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); flex: 1; }
+.form-card input, .form-card select, .form-card textarea { padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; font: inherit; }
+.form-card :is(input, select, textarea):focus { outline: 2px solid var(--primary-soft); border-color: var(--primary); }
+.form-card .row { display: flex; gap: 14px; flex-wrap: wrap; }
+.actions { display: flex; justify-content: flex-end; gap: 10px; }
+.btn-ghost, .btn-danger { border: 1px solid var(--border); background: #fff; padding: 10px 16px; border-radius: 9px; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; }
+.btn-danger { color: #be123c; border-color: #fecdd3; }
+.btn-danger:hover { background: #ffe4e6; }
+button.btn-primary { border: 0; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; }
+button.btn-primary:disabled { opacity: .6; }
+.top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.top-row h1 { margin: 0; }
+.profile-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; display: flex; gap: 20px; }
+.profile-card .big { width: 72px; height: 72px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; }
+.profile-card h2 { margin: 0 0 4px; }
+.profile-card p { margin: 2px 0; color: var(--muted); }
+.notfound { text-align: center; padding: 60px 0; }
+.notfound h1 { font-size: 64px; margin: 0; color: var(--primary); }

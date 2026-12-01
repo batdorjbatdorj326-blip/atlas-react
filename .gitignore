@@ -1,0 +1,8 @@
+node_modules
+server/node_modules
+server/users.json
+server/tasks.json
+.env
+build
+dist
+.DS_Store
